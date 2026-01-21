@@ -1,0 +1,6 @@
+nicegui
+pandas
+yfinance
+gspread
+google-auth
+uvicorn
